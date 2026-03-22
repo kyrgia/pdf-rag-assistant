@@ -34,13 +34,13 @@ This project uses a **Retrieval-Augmented Generation (RAG)** workflow:
 ## Screenshots
 
 ### Home screen
-![alt text](image.png)
+![Home screen](assets/image.png)
 
 ### Answer view
-![alt text](image-1.png)
+![Answer view](assets/image-1.png)
 
 ### Retrieved evidence
-![alt text](image-2.png)
+![Retrieved evidence](assets/image-2.png)
 
 ---
 
